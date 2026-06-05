@@ -1,0 +1,14 @@
+{
+  "name": "your-hotel-name",
+  "version": "1.0.0",
+  "description": "Your Hotel Name - Official Website",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node seed.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "sql.js": "^1.14.1"
+  }
+}
